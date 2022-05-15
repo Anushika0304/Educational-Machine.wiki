@@ -41,6 +41,63 @@ Miko 3 also has a touchscreen that kids can use to improve learning experiences 
 ## **REFERENCE**
 https://littlerobotshop.com/miko-3-review/
 
+
+
+
+## **CARD TYPE EDUCATIONAL MACHINE**
+![](https://m.media-amazon.com/images/I/61jYdUsoJgL._AC_SL1200_.jpg)
+## **WHAT IS CARD TYPE EDUCATIONAL MACHINE?**
+The learning machine is designed in a portable size and it is easy for you to carry and store, you can play it with your kids anytime anywhere. Specially designed for young children, the machine is small and light, with cute graphics, suitable for children's small hands. Live recording, standard pronunciation, No WIFI required. it lets kids have enough time to learn and play. 
+## **HOW IS CARD TYPE AN EDUCATIONAL MACHINE?**
+Educational literacy toy, allows children to make the connection between objects and their names with the flashcards. Perfect for preschoolers, matching letter helps develop memory skills, strategic thinking, sociability, spelling and increases word recognition. By this product the kids can learn names of different fruits, vegetables, animals etc. This further enhances the visual knowledge and the imagination of a child. When the card is inserted, the product makes a standard pronunciation and the voice of the object which helps the child to pronounce the words better and know the sounds of various objects.   
+![](https://m.media-amazon.com/images/I/71yj1LpXXeL._AC_SL1200_.jpg)
+## **COMPONENTS**
+|Sl.NO |NAME OF THE COMPONENTS|TYPES|PICTURE|
+|------|----------------------|-----|-------|
+|1.|300mAh BATTERY|ELECTRONIC|![](https://m.media-amazon.com/images/I/31qZBKuECWL.jpg)|
+|2.|USB CABLE|ELECTRONIC|![](https://m.media-amazon.com/images/I/61kT7kpt2hL._SL1500_.jpg)|
+|3.|CARD READER|ELECTRONIC|![](https://img.joomcdn.net/49e0abc1d993779b5434b1ed7007f4a8ba7448b8_original.jpeg)|
+|4.|MICRO SPEAKERS|ELECTRONIC|![](https://islproducts.com/wp-content/uploads/20mm-mylar-speaker-assembly.jpg)|
+|5.|CHIP SENSOR|ELECTRONIC|![](https://ars.els-cdn.com/content/image/3-s2.0-B9780444521903000318-gr15.jpg)|
+
+## **HOW IT WORKS?**
+![](https://m.media-amazon.com/images/S/aplus-media-library-service-media/87ec8e67-00f0-4aa4-bc8c-3dd37ba37604.__CR0,0,300,300_PT0_SX300_V1___.jpg)
+
+STEP 1:Insert the card to the card reader
+
+
+![](https://m.media-amazon.com/images/S/aplus-media-library-service-media/13650b6d-b668-412f-9200-b4d869e0cb3f.__CR0,0,300,300_PT0_SX300_V1___.jpg)
+
+STEP 2:The card reader will pronounce the word and make a sound
+
+
+![](https://m.media-amazon.com/images/S/aplus-media-library-service-media/7ee1c303-dfca-4015-82e3-95081c09cd04.__CR0,0,300,300_PT0_SX300_V1___.jpg)
+
+STEP 3:Press repeat button to replay the sound, press the volume button to adjust volume
+
+## **ADVANTAGES**
+* Easy to Use for Toddler.
+* As no screen is used, it protects baby's eyesight.
+* Fun and educational toys which helps kid to recognize essential words.
+* Light weight and convenient to handle.
+* Low maintenance and easy to use. 
+* Strengthening parent children interaction.
+
+## **LIMITATIONS**
+* The kid can learn only limited words.
+
+## ** REFERENCE**
+https://www.amazon.com/dp/B09F2XPKTK/ref=sspa_dk_detail_0?spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyMkRPUDdCSDJVUlM2JmVuY3J5cHRlZElkPUEwODQ3NDY0M0hKTk5WRktSWUdJViZlbmNyeXB0ZWRBZElkPUEwNzM5NDU1MUtISzRCMDYzVDhGWCZ3aWRnZXROYW1lPXNwX2RldGFpbDImYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl&th=1
+
+
+
+
+
+
+
+
+
+
   
 
 
